@@ -1,0 +1,5 @@
+{
+  "name": "Gestion Cotisations",
+  "description": "An advanced web application for managing member contributions, treasury, and communications for an association. Features include a dashboard with analytics, detailed contribution tracking, member management, transaction logging, and integrated WhatsApp messaging for reminders and reports. The app supports both French and Arabic (with RTL layout).",
+  "requestFramePermissions": []
+}
